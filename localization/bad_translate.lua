@@ -4568,7 +4568,7 @@ return {
 			b_change = 'When will that change?',
 			malverk_low = 'Like the worst',
 			malverk_high = 'how tall are you',
-            --This text has no vanilla loc key and is normally hardcoded. TRANSLATE THIS LATER
+            --Not localized in vanilla and what i used for the translation just doesnt work because google fucked the api. fml
             ph_voucher_restock_1 = "DEFEAT",
             ph_voucher_restock_2 = "BOSS BLIND",
             ph_voucher_restock_3 = "TO RESTOCK",
